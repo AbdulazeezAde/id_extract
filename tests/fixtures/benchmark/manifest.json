@@ -1,0 +1,20 @@
+{
+  "fixtures": [
+    {
+      "name": "clean_passport_mrz",
+      "path": "clean_passport_mrz.png"
+    },
+    {
+      "name": "rotated_text",
+      "path": "rotated_text.png"
+    },
+    {
+      "name": "low_contrast_text",
+      "path": "low_contrast_text.png"
+    },
+    {
+      "name": "multilingual_labels",
+      "path": "multilingual_labels.png"
+    }
+  ]
+}

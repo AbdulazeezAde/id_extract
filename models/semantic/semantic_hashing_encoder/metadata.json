@@ -1,0 +1,12 @@
+{
+  "name": "semantic_hashing_encoder",
+  "type": "semantic_encoder",
+  "feature_extractor": "sha256_trigram_hashing",
+  "dimensions": 64,
+  "pooling": "none",
+  "normalization": "l2",
+  "onnx_input": "features",
+  "onnx_output": "embeddings",
+  "parity_threshold": 0.999,
+  "source_model": "idextract deterministic semantic hashing encoder"
+}
